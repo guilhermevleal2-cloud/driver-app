@@ -1,0 +1,102 @@
+/* Estimation Section Styles */
+.toggle-link-btn {
+    background: transparent;
+    border: none;
+    color: var(--accent);
+    font-size: 0.9rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 0;
+    font-weight: 500;
+    transition: opacity 0.2s;
+}
+
+.toggle-link-btn:hover {
+    opacity: 0.8;
+}
+
+#estimation-toggle-icon {
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+.estimation-container {
+    margin-top: 10px;
+    padding: 15px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    animation: slideDown 0.3s ease;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.estimation-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.small-group label {
+    font-size: 0.75rem !important;
+    margin-bottom: 4px !important;
+    color: var(--text-muted);
+}
+
+.small-group input {
+    font-size: 0.9rem !important;
+    padding: 8px !important;
+}
+
+.estimation-result {
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+    padding: 10px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.est-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 5px;
+}
+
+.est-row:last-child {
+    margin-bottom: 0;
+}
+
+.main-est {
+    font-size: 0.95rem;
+    color: var(--text-color);
+}
+
+.diff-est {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    border-top: 1px dashed rgba(255, 255, 255, 0.1);
+    padding-top: 5px;
+    margin-top: 5px;
+}
+
+.diff-positive {
+    color: var(--success);
+}
+
+.diff-negative {
+    color: var(--danger);
+    /* Make sure this var exists, usually red */
+}

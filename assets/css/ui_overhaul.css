@@ -1,0 +1,125 @@
+/* === MODAL BLOCK SYSTEM === */
+.modal-block-primary {
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 16px;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.modal-block-estimation {
+    margin-bottom: 15px;
+}
+
+.modal-block-payment {
+    background: rgba(16, 185, 129, 0.1);
+    /* Subtle green tint for payment */
+    border: 1px solid rgba(16, 185, 129, 0.3);
+    border-radius: 16px;
+    padding: 15px;
+    animation: fadeIn 0.3s ease;
+}
+
+/* === INPUT IMPROVEMENTS === */
+.small-group input {
+    font-size: 1.1rem !important;
+    text-align: center;
+    font-weight: 600;
+    color: var(--text-color);
+}
+
+/* Remove Arrows from Number Inputs */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+input[type=number] {
+    -moz-appearance: textfield;
+}
+
+/* === SPACING TWEAKS === */
+.app-selector-grid {
+    margin-bottom: 10px;
+}
+
+.payment-selector {
+    margin-bottom: 5px;
+}
+
+/* === MODAL FIXES (STRICT GRID CENTERING) === */
+.modal-overlay {
+    display: grid !important;
+    place-items: center !important;
+    padding: 20px !important;
+    position: fixed !important;
+    inset: 0 !important;
+    z-index: 9999 !important;
+    background: rgba(0, 0, 0, 0.85) !important;
+    backdrop-filter: blur(5px);
+}
+
+.modal,
+.modal-content {
+    margin: auto !important;
+    position: relative !important;
+    max-width: 95% !important;
+    width: 440px !important;
+    max-height: 90vh !important;
+    overflow-y: auto !important;
+    /* Ensure box model doesn't break centering */
+    transform: none !important;
+}
+
+/* Fix for button groups using the new class */
+.modal-actions {
+    display: flex !important;
+    gap: 8px !important;
+    justify-content: center !important;
+    width: 100% !important;
+}
+
+.modal-actions .btn {
+    border-radius: 12px !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.5px !important;
+    text-transform: uppercase !important;
+    font-size: 0.9rem !important;
+    flex: 1 !important;
+}
+
+/* === MODAL INSTRUCTION TEXT === */
+.modal-instruction-text {
+    text-align: center;
+    margin-bottom: 15px;
+    /* Gave it some breathing room back */
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px dashed rgba(255, 255, 255, 0.1);
+}
+
+@keyframes pulse-border {
+    0% {
+        border-color: rgba(99, 102, 241, 0.4);
+        box-shadow: 0 0 0 0 rgba(99, 102, 241, 0.4);
+    }
+
+    70% {
+        border-color: rgba(99, 102, 241, 1);
+        box-shadow: 0 0 0 10px rgba(99, 102, 241, 0);
+    }
+
+    100% {
+        border-color: rgba(99, 102, 241, 0.4);
+        box-shadow: 0 0 0 0 rgba(99, 102, 241, 0);
+    }
+}
+
+.highlight-action {
+    animation: pulse-border 2s infinite;
+    border-color: var(--primary) !important;
+}
